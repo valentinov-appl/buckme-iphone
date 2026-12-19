@@ -1,4 +1,4 @@
-  name: Build BuckMe IPA
+name: Build BuckMe IPA
 
 on:
   workflow_dispatch:
